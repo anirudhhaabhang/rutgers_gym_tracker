@@ -190,9 +190,7 @@ def poll_once():
 
 def main():
     print("Starting schedule-aware Rutgers Gym busyness poller...")
-    while True:
-        poll_once()
-        time.sleep(POLL_INTERVAL_SECONDS)
+    poll_once()
 
 
 if __name__ == "__main__":
