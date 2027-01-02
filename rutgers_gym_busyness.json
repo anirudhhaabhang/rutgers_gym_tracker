@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:31:27.966055-05:00",
+  "updated_at": "2027-01-02T02:13:20.373098-05:00",
   "timezone": "America/New_York",
   "gyms": {
     "college_ave": {
@@ -12,7 +12,7 @@
     "werblin": {
       "name": "Sonny Werblin Recreation Center",
       "is_open": false,
-      "hours_today": "Closed",
+      "hours_today": "11:00-19:00",
       "current_popularity": 0,
       "is_live": false
     },
